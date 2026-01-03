@@ -1,0 +1,11 @@
+.navbar .collapse .navbar-nav a{
+    color: #8f90ee;
+}
+
+.navbar .collapse .d-flex button{
+    background-color: #FB2E86;
+}
+
+.navbar .collapse .navbar-nav .nav-item a:hover{
+    color: #FB2E86;
+}
